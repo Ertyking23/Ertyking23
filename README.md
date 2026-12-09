@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Ertyking23
-- 👀 I’m interested in Game Develloping
+- 👀 I’m interested in Game Development 
 - 🌱 I’m currently learning Unity & C#
 
 <!---
